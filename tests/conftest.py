@@ -2,10 +2,12 @@
 """pytest 公共 fixture：每个用例使用独立临时 SQLite 数据库。"""
 import os
 import sys
+
+# 先把项目根目录加入 sys.path，再导入业务模块
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 import pytest
 import db.database as database
-
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 
 @pytest.fixture()
