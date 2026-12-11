@@ -1,0 +1,22 @@
+# Python 缓存与构建产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 测试 / 覆盖率缓存
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+.hypothesis/
+
+# 本地数据库
+*.db
+*.sqlite3
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
